@@ -10,4 +10,10 @@ public class TestHello {
         assertEquals(result, 15);
     }
 
+
+    @Test
+    public void testBar(){
+        int lab = 1 + 1;
+        assertEquals(lab, 2);
+    }
 }
